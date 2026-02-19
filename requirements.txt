@@ -1,0 +1,20 @@
+# Note: This is a Node.js/Next.js project.
+# Standard Python dependencies are usually listed here.
+# Below are the Node.js dependencies for reference (from package.json):
+
+@supabase/ssr
+@supabase/supabase-js
+lucide-react
+next
+react
+react-dom
+
+# DevDependencies:
+@tailwindcss/postcss
+@types/node
+@types/react
+@types/react-dom
+eslint
+eslint-config-next
+tailwindcss
+typescript
