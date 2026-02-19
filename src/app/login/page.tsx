@@ -6,14 +6,18 @@ import { BookmarkIcon } from 'lucide-react'
 export default function LoginPage() {
     const supabase = createClient()
 
-    const handleGoogleSignIn = async () => {
-        await supabase.auth.signInWithOAuth({
-            provider: 'google',
-            options: {
-                redirectTo: `${window.location.origin}/auth/callback`,
-            },
-        })
-    }
+        const handleGoogleSignIn = async () => {
+    await supabase.auth.signInWithOAuth({
+        provider: "google",
+        options: {
+        redirectTo:
+            process.env.NODE_ENV === "production"
+            ? "https://bookmark-app.vercel.app"
+            : "http://localhost:3000",
+        },
+    });
+    };
+
 
     return (
         <div className="min-h-screen flex items-center justify-center bg-gray-950 px-4">
